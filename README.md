@@ -60,4 +60,4 @@ Task_1 (portfolio)/
 **Hafiz Muhammad Ahmed**
 
 - GitHub: [hmahmd](https://github.com/hmahmd)
-- LinkedIn: [hmahmd](https://linkedin.com/in/)
+- LinkedIn: [hmahmd](https://linkedin.com/in/hmahmd)
