@@ -37,7 +37,7 @@ A simple one-page portfolio website built with **HTML, CSS and JS** as Task 1 of
 ## Folder Structure
 
 ```
-Task_1 (`portfolio`)/
+Task_1 (portfolio)/
 ├── index.html
 ├── style.css
 ├── images/
@@ -60,4 +60,4 @@ Task_1 (`portfolio`)/
 **Hafiz Muhammad Ahmed**
 
 - GitHub: [hmahmd](https://github.com/hmahmd)
-- LinkedIn: [hmahmd](https://linkedin.com/in/hmahmd)
+- LinkedIn: [hmahmd](https://linkedin.com/in/)
