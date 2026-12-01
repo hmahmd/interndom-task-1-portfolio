@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Font and icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- My css file -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <h2 class="logo">Hafiz Muhammad Ahmed</h2>
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Home section -->
+    <section id="home" class="home">
+      <h1>Hi, I am Hafiz Muhammad Ahmed</h1>
+      <p>Frontend Development Intern</p>
+      <a href="#projects" class="btn">See My Projects</a>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="about">
+      <h2 class="title">About Me</h2>
+      <div class="about-box">
+        <img
+          src="images/profile.png"
+          alt="My profile picture"
+          class="profile-pic"
+        />
+        <p>
+          Hello! I am a student who is learning web development. I like making
+          simple and clean websites with HTML and CSS. Right now I am doing a
+          frontend internship and I am trying to get better every day.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills" class="skills">
+      <h2 class="title">My Skills</h2>
+      <div class="skills-box">
+        <div class="skill">
+          <p><i class="fab fa-html5"></i> HTML</p>
+          <div class="bar"><div class="fill" style="width: 90%"></div></div>
+        </div>
+
+        <div class="skill">
+          <p><i class="fab fa-css3-alt"></i> CSS</p>
+          <div class="bar"><div class="fill" style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill">
+          <p><i class="fab fa-js"></i> JS</p>
+          <div class="bar"><div class="fill" style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill">
+          <p><i class="fab fa-git-alt"></i> Git and Github</p>
+          <div class="bar"><div class="fill" style="width: 89%"></div></div>
+        </div>
+
+        <div class="skill">
+          <p><i class="fab fa-mobile-screen"></i>Responsive Design</p>
+          <div class="bar"><div class="fill" style="width: 95%"></div></div>
+        </div>
+
+        <div class="skill">
+          <p><i class="fab fa-figma"></i> Figma</p>
+          <div class="bar"><div class="fill" style="width: 75%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects" class="projects">
+      <h2 class="title">My Projects</h2>
+      <div class="projects-box">
+        <!-- <div class="card">
+          <img src="images/project1.jpg" alt="Project 1 screenshot" />
+          <div class="card-text">
+            <h3>Rastaurnat Website</h3>
+            <p>
+              A simple one page website for a restaurant with a menu and contact
+              details.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/project2.jpg" alt="Project 2 screenshot" />
+          <div class="card-text">
+            <h3>To Do List</h3>
+            <p>
+              A small to do list page with a clean layout that works on mobile
+              too.
+            </p>
+          </div>
+        </div> -->
+
+        <div class="card">
+          <img
+            src="images/project1.png"
+            alt="BMI Calculator screenshot"
+            class="card-img card-img-1"
+          />
+          <div class="card-text">
+            <h3>BMI Calculator</h3>
+            <p>
+              Enter your weight and height to get your BMI and see if you are
+              underweight, normal, overweight or obese.
+            </p>
+            <a href="https://bmiwise.vercel.app" target="_blank">Live Demo</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="images/project2.png"
+            alt="Prayer Time Finder screenshot"
+            class="card-img card-img-2"
+          />
+          <div class="card-text">
+            <h3>Prayer Time Finder</h3>
+            <p>
+              Search any city to see today's Fajr, Dhuhr, Asr, Maghrib and Isha
+              prayer times.
+            </p>
+            <a href="https://prayer-time-finder.vercel.app/" target="_blank"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="contact">
+      <h2 class="title">Contact Me</h2>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" id="nameInput" />
+        <input type="email" placeholder="Your Email" id="emailInput" />
+        <textarea rows="5" placeholder="Your Message" id="textArea"></textarea>
+        <button type="submit" class="btn" id="submitBtn">Send Message</button>
+      </form>
+
+      <div class="social">
+        <a href="https://github.com/hmahmd" target="_blank"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a href="https://linkedin.com/in/hmahmd" target="_blank"
+          ><i class="fab fa-linkedin"></i
+        ></a>
+        <a href="https://vercel.com/hmahmds-projects" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M12 2L23 21H1L12 2z" /></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Made by Hafiz Muhammad Ahmed | Interndom Internship</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
