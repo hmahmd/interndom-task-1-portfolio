@@ -7,8 +7,11 @@ submitBtn.addEventListener("click", (e) => {
   e.preventDefault();
 
   if (
-    nameInput.value === "" ||emailInput.value === "" ||textArea.value === "") {
-    alert("Plz Fill the all input!")
+    nameInput.value === "" ||
+    emailInput.value === "" ||
+    textArea.value === ""
+  ) {
+    alert("Plz Fill the all input!");
     return;
   } else alert("Your data is successfully recorded!");
 
